@@ -1,0 +1,13 @@
+{
+  "name": "r2-image-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "R2 图片代理 Worker：KV 文件清单防刷 + Referer 白名单 + CDN 缓存",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.120.0"
+  }
+}

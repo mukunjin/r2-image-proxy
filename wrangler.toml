@@ -1,0 +1,22 @@
+name = "r2-image-proxy"
+main = "src/index.js"
+compatibility_date = "2025-08-01"
+
+# R2 桶绑定
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "blog"
+
+# 文件清单 KV
+[[kv_namespaces]]
+binding = "FILE_INDEX"
+id = "8b49fecaad9148c78a41d75386c5d05a"
+
+# 自定义域名绑定（部署时自动创建；若该域名仍绑定 R2 Custom Domain，需先在控制台解除）
+[[routes]]
+pattern = "img.mukunjin.com"
+custom_domain = true
+
+# 每 6 小时自动重建文件清单
+[triggers]
+crons = ["0 */6 * * *"]
