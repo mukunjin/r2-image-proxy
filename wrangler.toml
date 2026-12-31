@@ -10,7 +10,7 @@ bucket_name = "blog"
 # 文件清单 KV
 [[kv_namespaces]]
 binding = "FILE_INDEX"
-id = "8b49fecaad9148c78a41d75386c5d05a"
+id = "d3d0583946324803a4dc5aadbae798b8"
 
 # 自定义域名绑定（部署时自动创建；若该域名仍绑定 R2 Custom Domain，需先在控制台解除）
 [[routes]]
